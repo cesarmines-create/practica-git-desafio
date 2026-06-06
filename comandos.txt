@@ -1,0 +1,25 @@
+Comandos básicos de Git
+
+1. Crear repositorio local:
+git init
+
+2. Ver el estado del proyecto:
+git status
+
+3. Agregar archivos al área de preparación:
+git add .
+
+4. Guardar una versión del proyecto:
+git commit -m "proyecto inicial"
+
+5. Crear o renombrar la rama principal como main:
+git branch -m main
+
+6. Conectar el repositorio local con GitHub:
+git remote add origin URL_DEL_REPOSITORIO
+
+7. Subir los cambios a GitHub:
+git push -u origin main
+
+8. Revisar nuevamente el estado:
+git status
